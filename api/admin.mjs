@@ -52,11 +52,13 @@ const EMAIL_HASHES = new Set([
   "9479f7c7220ab7c54462531299c8cecb50d23b3ef83f3fef925374aae748304a"
 ]);
 const PATHS = {
-  '/': { market: 'US', report_month: '2026-11' },
-  '/index.html': { market: 'US', report_month: '2026-11' },
+  '/': { market: 'US', report_month: '2026-12' },
+  '/index.html': { market: 'US', report_month: '2026-12' },
   '/reports/2026-10.html': { market: 'US', report_month: '2026-10' },
   '/reports/2026-11.html': { market: 'US', report_month: '2026-11' },
-  '/reports/jp/2026-11.html': { market: 'JP', report_month: '2026-11' }
+  '/reports/jp/2026-11.html': { market: 'JP', report_month: '2026-11' },
+  '/reports/2026-12.html': { market: 'US', report_month: '2026-12' },
+  '/reports/jp/2026-12.html': { market: 'JP', report_month: '2026-12' }
 };
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
